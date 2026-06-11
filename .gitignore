@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build Output
+dist/
+build/
+
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# Firebase Admin Credentials
+service-account.json
+serviceAccountKey.json
+*firebase-adminsdk*.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE Files
+.vscode/
+.idea/
+
+# Temporary Files
+.tmp/
+.temp/
+.cache/
+
+# Coverage Reports
+coverage/
+
+# Railway
+.railway/
+
+# Generated Files
+*.tsbuildinfo
+
+# Local Environment Files
+*.local
+
+# Misc
+.env.backup
